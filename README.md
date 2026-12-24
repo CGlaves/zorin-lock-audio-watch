@@ -1,6 +1,6 @@
 # Zorin Lock Audio Watch
 
-[![ShellCheck](https://github.com/<your-username>/zorin-lock-audio-watch/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/<your-username>/zorin-lock-audio-watch/actions/workflows/shellcheck.yml)
+[![ShellCheck](https://github.com/CGlaves/zorin-lock-audio-watch/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/CGlaves/zorin-lock-audio-watch/actions/workflows/shellcheck.yml)
 
 A lightweight user daemon for **Zorin OS** (PipeWire + WirePlumber) that automatically mutes the default audio sink when the screen locks and unmutes it when you unlock, with optional preservation of prior manual mute state.
 
@@ -31,7 +31,7 @@ wpctl set-mute @DEFAULT_AUDIO_SINK@ 0
 ## Quick Install
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/zorin-lock-audio-watch.git
+git clone [https://github.com/](https://github.com/)CGlaves/zorin-lock-audio-watch.git
 cd zorin-lock-audio-watch
 ./install.sh
 ```

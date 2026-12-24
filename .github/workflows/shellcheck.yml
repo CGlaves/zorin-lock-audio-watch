@@ -14,12 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run ShellCheck on scripts
         uses: ludeeus/action-shellcheck@master
         with:
-          files: |
-            bin/lock-audio-watch.sh
-            install.sh
           severity: warning
+          additional_files: "install.sh"
